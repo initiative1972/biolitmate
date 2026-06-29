@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data & indexes (don't commit corpora / built indexes)
+data/index/
+data/*.json
+!data/sample_corpus.json
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Eval outputs
+evals/reports/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

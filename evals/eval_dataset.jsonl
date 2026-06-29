@@ -1,0 +1,5 @@
+{"question": "How does AlphaFold predict protein structure?", "expected_pmids": ["30000001"], "expected_keywords": ["deep learning", "sequence", "structure"]}
+{"question": "What do protein language models like ESM learn?", "expected_pmids": ["30000002"], "expected_keywords": ["embeddings", "structure", "function"]}
+{"question": "How is machine learning used for drug-target interaction prediction?", "expected_pmids": ["30000003"], "expected_keywords": ["drug", "target", "binding"]}
+{"question": "How are protein binding sites predicted from structure?", "expected_pmids": ["30000004"], "expected_keywords": ["binding", "pocket", "drug design"]}
+{"question": "Can deep learning design new proteins from scratch?", "expected_pmids": ["30000005"], "expected_keywords": ["de novo", "generative", "design"]}

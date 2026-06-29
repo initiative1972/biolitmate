@@ -1,0 +1,37 @@
+[
+  {
+    "pmid": "30000001",
+    "title": "AlphaFold and the accelerating impact of deep learning on protein structure prediction",
+    "abstract": "Deep learning methods such as AlphaFold predict three-dimensional protein structures directly from amino acid sequence with near-experimental accuracy. By learning evolutionary couplings from multiple sequence alignments and modelling inter-residue distances, these systems have produced structures for nearly all human proteins. Accurate structure prediction accelerates drug target identification, enzyme design, and the study of disease-causing mutations.",
+    "journal": "Nature Reviews",
+    "year": "2021"
+  },
+  {
+    "pmid": "30000002",
+    "title": "Protein language models (ESM) capture functional and structural properties from sequence",
+    "abstract": "Evolutionary Scale Modeling (ESM) trains transformer language models on millions of protein sequences. The learned embeddings encode secondary structure, contact maps, and functional sites without explicit supervision. ESM embeddings improve downstream tasks including variant effect prediction and remote homology detection, and can seed structure prediction pipelines.",
+    "journal": "PNAS",
+    "year": "2021"
+  },
+  {
+    "pmid": "30000003",
+    "title": "Machine learning for drug-target interaction prediction",
+    "abstract": "Predicting drug-target interactions (DTI) is central to early drug discovery. Bilinear attention networks and graph neural networks model the interaction between small-molecule ligands and protein binding pockets. Interpretable attention maps highlight the residues and substructures driving binding, supporting medicinal chemistry decisions and reducing costly wet-lab screening.",
+    "journal": "Bioinformatics",
+    "year": "2023"
+  },
+  {
+    "pmid": "30000004",
+    "title": "Binding site prediction from protein structure using machine learning",
+    "abstract": "Identifying ligand binding sites on a protein surface is a prerequisite for structure-based drug design. Template-free machine learning methods such as P2Rank score surface points using physicochemical and geometric features to rank candidate pockets. These predictions guide docking and virtual screening campaigns.",
+    "journal": "Journal of Cheminformatics",
+    "year": "2018"
+  },
+  {
+    "pmid": "30000005",
+    "title": "Generative models for de novo protein design",
+    "abstract": "Generative deep learning enables de novo design of proteins with desired folds and functions. Diffusion models and inverse-folding networks generate novel backbones and sequences that fold to target structures. Designed binders and enzymes have been validated experimentally, opening applications in therapeutics and synthetic biology.",
+    "journal": "Nature Reviews Bioengineering",
+    "year": "2024"
+  }
+]
